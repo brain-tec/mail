@@ -1,15 +1,17 @@
 [project]
 name = "odoo-addons-oca-mail"
-version = "20.0.20261214.3"
+version = "20.0.20261216.1"
 dependencies = [
     "odoo-addon-mail_activity_board==20.0.*",
     "odoo-addon-mail_attach_existing_attachment==20.0.*",
     "odoo-addon-mail_forward==20.0.*",
     "odoo-addon-mail_gateway==20.0.*",
+    "odoo-addon-mail_gateway_telegram==20.0.*",
     "odoo-addon-mail_message_search==20.0.*",
     "odoo-addon-mail_partner_opt_out==20.0.*",
     "odoo-addon-mail_post_defer==20.0.*",
     "odoo-addon-mail_show_follower==20.0.*",
+    "odoo-addon-mail_suggested_recipient_unchecked==20.0.*",
     "odoo-addon-mail_template_domain==20.0.*",
 ]
 classifiers=[
